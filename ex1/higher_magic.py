@@ -42,7 +42,7 @@ if __name__ == "__main__":
 
     print("Testing spell combiner...")
     combined_spell = spell_combiner(heal, fireball)
-    print(f"Combined spell result: {combined_spell("dragon", 67)}")
+    print(f"Combined spell result: {combined_spell('dragon', 67)}")
 
     print()
     print("Testing power amplifier...")
@@ -59,4 +59,4 @@ if __name__ == "__main__":
     print()
     print("Testing spell sequence...")
     sequence_spell = spell_sequence([heal, fireball])
-    print(f"spell sequence result: {sequence_spell("dragon", 67)}")
+    print(f"spell sequence result: {sequence_spell('dragon', 67)}")
